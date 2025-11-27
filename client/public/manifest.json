@@ -1,0 +1,48 @@
+{
+  "name": "NeuroMon: Infinite Worlds",
+  "short_name": "NeuroMon",
+  "description": "An infinite procedural open-world monster battler with AI rivals. Battle, capture, and train monsters in a sci-fi neural network themed world.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e1525",
+  "theme_color": "#0e1525",
+  "orientation": "any",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Play Game",
+      "short_name": "Play",
+      "description": "Start playing NeuroMon",
+      "url": "/",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "AI Experiment",
+      "short_name": "Experiment",
+      "description": "Watch AI vs AI battles",
+      "url": "/experiment",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
